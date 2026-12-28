@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: arial, sans-serif;
+    background-color: white;
+    color: black;
+    }
+    /* Navigation*/
+    nav{
+        background-color: #ddd;
+        padding: 20px;
+    }
+nav ul{
+    display: flex;
+    justify-content:left;
+    gap: 30px;
+    list-style: none;
+}
+nav a {
+    color: blue;
+    text-decoration: double;
+}
+.card h1 {
+    front-size:center;
+    padding: 60px;
+}
+.about{
+    padding: 40px;
+    text-align: center;
+}
+.Skill{
+    display: grid;
+    grid-template-columns: blue;
+    gap1:15px
+}
+.skill{
+    background-color: pink;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+.contact{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20;
+    border-radius: 10px;
+    background-color:white;
+}
